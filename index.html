@@ -8,39 +8,66 @@
   <script src="app.js" defer></script>
 </head>
 <body>
-  <header class="topbar">
-    <h1>你好，我是 Lian553</h1>
-    <button id="theme-toggle" type="button">切换到深色</button>
-  </header>
+  <button id="theme-toggle" class="theme-button" type="button">切换到深色</button>
 
-  <main>
-    <section class="card">
-      <h2>这是我的第一个网页</h2>
-      <p>我现在正在从零开始学做网页。这个页面只有前端，没有后端，也没有数据库。</p>
-      <p>双击这个文件，就能在浏览器里看到它。改一行代码，刷新一下，结果立刻出现。</p>
-    </section>
+  <div class="board">
+    <header class="sticky sticky-yellow hero">
+      <span class="magnet magnet-red"></span>
+      <p class="hero-label">我的第一个网页</p>
+      <h1>你好，我是 Lian553</h1>
+      <p class="hero-sub">从零开始学做网页 · 正在练 C++</p>
+    </header>
 
-    <section class="card">
-      <h2>我正在学什么</h2>
-      <ul>
-        <li><strong>HTML</strong>：决定页面上有什么内容。</li>
-        <li><strong>CSS</strong>：决定内容长什么样，比如字号和颜色。</li>
-        <li><strong>JavaScript</strong>：决定点按钮之后发生什么。</li>
-        <li><strong>C++</strong>：我的主力练习语言，之后会用它写后端。</li>
-      </ul>
-    </section>
+    <main>
+      <section class="sticky sticky-pink intro">
+        <span class="magnet magnet-blue"></span>
+        <h2>这是我的第一个网页</h2>
+        <p>我现在正在从零开始学做网页。这个页面只有前端，没有后端，也没有数据库。</p>
+        <p>双击这个文件，就能在浏览器里看到它。改一行代码，刷新一下，结果立刻出现。</p>
+      </section>
 
-    <section class="card">
-      <h2>我的链接</h2>
-      <p>
-        <a href="https://github.com/Lian553" target="_blank" rel="noopener">我的 GitHub 主页</a>
-      </p>
-      <p>这里以后可以放你的博客、项目或者其他想让别人看到的东西。</p>
-    </section>
-  </main>
+      <section class="section">
+        <h2 class="section-title">我正在学什么</h2>
+        <div class="skill-grid">
+          <article class="sticky sticky-yellow skill">
+            <span class="magnet magnet-red"></span>
+            <span class="skill-number">01</span>
+            <h3>HTML</h3>
+            <p>决定页面上有什么内容。</p>
+          </article>
+          <article class="sticky sticky-pink skill">
+            <span class="magnet magnet-blue"></span>
+            <span class="skill-number">02</span>
+            <h3>CSS</h3>
+            <p>决定内容长什么样，比如字号和颜色。</p>
+          </article>
+          <article class="sticky sticky-blue skill">
+            <span class="magnet magnet-red"></span>
+            <span class="skill-number">03</span>
+            <h3>JavaScript</h3>
+            <p>决定点按钮之后发生什么。</p>
+          </article>
+          <article class="sticky sticky-green skill">
+            <span class="magnet magnet-blue"></span>
+            <span class="skill-number">04</span>
+            <h3>C++</h3>
+            <p>我的主力练习语言，之后会用它写后端。</p>
+          </article>
+        </div>
+      </section>
 
-  <footer>
-    <p>下一步：用 C++ 写一个小程序，把这个页面发给浏览器。</p>
-  </footer>
+      <section class="sticky sticky-blue link-card">
+        <span class="magnet magnet-red"></span>
+        <h2>我的链接</h2>
+        <a class="link-button" href="https://github.com/Lian553" target="_blank" rel="noopener">去我的 GitHub 主页看看</a>
+        <p class="link-note">这里以后可以放你的博客、项目或者其他想让别人看到的东西。</p>
+      </section>
+    </main>
+
+    <div class="eraser" aria-hidden="true">
+      <span class="eraser-handle"></span>
+      <span class="eraser-pad"></span>
+    </div>
+  </div>
 </body>
 </html>
